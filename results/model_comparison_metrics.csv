@@ -1,0 +1,6 @@
+,MAE,MSE,RMSE,R2_Score,Adjusted_R2
+Multiple Linear Regression,4.5353,33.654,5.8012,0.841,0.8189
+Random Forest Regressor (Default),4.8586,37.8144,6.1493,0.8214,0.7966
+Tuned Random Forest Regressor,4.883,38.1977,6.1804,0.8196,0.7945
+Polynomial Regression (Degree 2),5.2049,43.8242,6.62,0.793,0.7642
+Simple Linear Regression,5.8319,57.122,7.5579,0.7302,0.7268
